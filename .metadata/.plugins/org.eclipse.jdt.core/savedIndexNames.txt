@@ -1,0 +1,5 @@
+INDEX VERSION 1.134+E:\Uni\Semester 4\Adv. Prog\project\tracker.expenses_MO (3)\.metadata\.plugins\org.eclipse.jdt.core
+3581163120.index
+1963664761.index
+2432629715.index
+1865797976.index
